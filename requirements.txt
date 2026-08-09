@@ -1,0 +1,32 @@
+# --- Environment & security ---
+python-dotenv==1.0.1
+
+# --- Data ingestion & connectivity ---
+requests==2.32.3
+httpx==0.27.2
+SQLAlchemy==2.0.35
+psycopg2-binary==2.9.9
+
+# --- Data processing & transformation ---
+pandas==2.2.3
+polars==1.9.0
+pydantic==2.9.2
+pytz==2024.2
+
+# --- AI & logic enrichment ---
+anthropic==0.36.2
+openai==1.51.2
+instructor==1.5.2
+
+# --- Alerting & orchestration ---
+slack_sdk==3.33.1
+
+# --- Fintech toolkit ---
+forex-python==1.8
+
+# --- Logistics toolkit ---
+geopy==2.4.1
+openrouteservice==2.3.3
+
+# --- Runtime / retry utilities used by ingestion.py ---
+urllib3==2.2.3
